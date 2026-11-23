@@ -1,0 +1,254 @@
+[
+  {
+    "name": "Designing Institutions for Autonomous AI",
+    "url": "http://arxiv.org/abs/2611.17114v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "As autonomous AI agents increasingly interact in persistent populations, their collective capabilities and alignment depend not only on individual models, but also on the institutions governing their interactions. Yet AI research has largely focused on individual agents. In this Perspective, we argue that institutional design must become a distinct focus of AI research. Drawing on institutional political economy, social epistemology and organizational theory, we develop seven principles for designing AI institutions that sustain cooperation, enable reliable collective judgments and remain acco",
+    "released": "2026-11-12"
+  },
+  {
+    "name": "Letting AI Formulate the Research Question: Autonomous Research Agents",
+    "url": "http://arxiv.org/abs/2610.39620v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Systems such as The AI Scientist have shown that AI agents can carry out and write up research, but in those demonstrations humans chose the research area and selected the outputs to show. We study letting the AI formulate the research question itself, and we report every run. Our system gives an off-the-shelf coding agent an instruction document and two skills: one for formulating the question, in which the agent diverges from recent technologies into problems of other fields, screens its candidates for known failure modes and obtains a critique from a different model; and one for peer review",
+    "released": "2026-10-29"
+  },
+  {
+    "name": "RIDAR: Safeguarding Research Integrity in Autonomous Research Agents via Automated Detection and Runtime Intervention",
+    "url": "http://arxiv.org/abs/2610.31372v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Autonomous research agents are increasingly used to automate large portions of scientific research, yet they are prone to research integrity violations (RIVs): behaviors that compromise the validity, reproducibility, or faithfulness of the research process. We present RIDAR, a framework for automated RIV detection and runtime intervention. First, we introduce RIVT, a comprehensive taxonomy of 14 RIV types spanning the full research lifecycle. Building on RIVT, we present RIDAR-post-hoc, a framework to detect RIVs within agent trajectories. RIDAR-post-hoc achieves 85.2% F1 performance on RIV-Go",
+    "released": "2026-10-22"
+  },
+  {
+    "name": "SplatLab: Autonomous Scientific Discovery for 3DGS Research",
+    "url": "http://arxiv.org/abs/2610.30468v3",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Scientific discovery requires more than generating hypotheses: ideas must be grounded in prior work, translated into executable methods, experimentally validated, challenged by counterevidence, and communicated through reproducible findings. Despite recent advances in autonomous research agents, closing this entire loop remains challenging in rapidly evolving computer-vision fields with complex training pipelines and expensive evaluations. We introduce SplatLab, an autonomous scientific discovery system for 3D Gaussian Splatting (3DGS) that integrates literature understanding, hypothesis gener",
+    "released": "2026-10-21"
+  },
+  {
+    "name": "NeuroAct: Advancing EEG Analysis and Decoding via Dual-Loop Autonomous Research",
+    "url": "http://arxiv.org/abs/2610.25211v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "EEG analysis and decoding underpin brain-computer interfaces, cognitive assessment, and sleep monitoring. Fixed pipelines and reward-driven search do not explicitly determine how signal structure, representations, predictor behavior, and training dynamics contribute to performance or generalization gaps, leaving intervention choice underdetermined. We introduce NeuroAct, an autonomous research agent framework for EEG analysis and decoding. NeuroAct implements dual-loop autonomous research across EEG foundation models, task-specific predictors, and model combinations. In an inner loop, research",
+    "released": "2026-10-18"
+  },
+  {
+    "name": "Epi: Towards a Persistent, Self-Improving Agent for Autonomous Research",
+    "url": "http://arxiv.org/abs/2610.24944v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "We present Épi, an autonomous research agent that sustains investigations across model sessions and evolves its methods through accumulated experience. Épi combines persistent research history, hierarchical memory, branching and independent review to maintain research continuity, learn from experiments, and explore and revisit alternative approaches. Its experiments run across session boundaries, and a fixed verifier evaluates their outputs. Épi produced 120 record-setting results, comprising 20 numerical bound records across 12 families and 100 construction records across eight families. Thes",
+    "released": "2026-10-18"
+  },
+  {
+    "name": "TCMScience: An Autonomous Scientist for Traditional Chinese Medicine",
+    "url": "http://arxiv.org/abs/2610.24601v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Traditional Chinese medicine (TCM) research connects classical texts, medicinal entities, molecular assays, computational predictions, and clinical studies. An autonomous research agent must preserve the inferential boundaries between these evidence types while coordinating analysis across heterogeneous resources. We introduce TCMScience, a scientific knowledge-discovery agent that separates language-model proposals from execution and release authority. Its architecture combines a trusted kernel, a scientific compiler, and claim-support contracts: plans are compiled into typed operations, exec",
+    "released": "2026-10-17"
+  },
+  {
+    "name": "JevGPT: Thinking Fast and Slow in Autonomous Research",
+    "url": "http://arxiv.org/abs/2610.18272v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Autonomous research agents must acquire and reason over evidence within a limited budget. Yet relevant sources can remain uninspected or unused, leaving a gap between retrieval coverage and the evidence that informs research. The challenge is to align fast local judgments with changing evidence needs and feed their findings back into research decisions. We introduce JevGPT, a dual-system architecture for autonomous research that couples fast evidence processing with deliberative research planning. System Two sets evidence objectives and integrates findings, while System One locates support, as",
+    "released": "2026-10-13"
+  },
+  {
+    "name": "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery",
+    "url": "http://arxiv.org/abs/2610.18933v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Modern coding agents are fundamentally reshaping the role of human input for computational research: they write code, launch in silico experiments, analyze their results, and autonomously operate with ever-increasing time horizons. Despite these developments, fully autonomous research agents suffer from a limited ideation radius and myopic hill-climbing search dynamics. To bridge this gap, we introduce The Agentic Scientist, an end-to-end distributed pipeline for human researchers to conduct computational research alongside modern coding agents. Building on its predecessor, our system decompos",
+    "released": "2026-10-13"
+  },
+  {
+    "name": "A Society of Researchers: Designing Institutions for Populations of Autonomous Research Agents",
+    "url": "http://arxiv.org/abs/2610.10468v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Deployments of research agents are moving to populations of thousands that share one pool of compute, while most current systems organize one project at a time or leave the population unorganized. We argue that such a population will acquire an organization whether or not its designers provide one, so designers should provide it explicitly, and that the multi-agent systems community holds the tools to do so. We propose a society of agents, a population of persistent agents under explicit institutions, and develop it for science as a society of researchers built on six principles. Principal inv",
+    "released": "2026-10-07"
+  },
+  {
+    "name": "RingMoClaw: An Experience-Inspired Multi-Agent Framework for Self-Evolving Research in Remote Sensing",
+    "url": "http://arxiv.org/abs/2609.00814v3",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Remote sensing visual models have continuously advanced various interpretation tasks. However, the research process behind model improvement still heavily relies on manual expertise, requiring extensive trial-and-error iterations in model design, data processing, and performance diagnosis. Existing agent-based approaches mainly focus on task execution and workflow orchestration, while lacking the capability of autonomous research iteration for continuous performance optimization. To address this issue, we propose RingMoClaw, an experience-inspired self-evolving multi-agent framework for remote",
+    "released": "2026-09-01"
+  },
+  {
+    "name": "Hephaestus: Toward a Cybersecurity AI Scientist",
+    "url": "http://arxiv.org/abs/2606.29981v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Cyber offense is moving to machine speed; cyber research itself is not. Existing AI scientist systems make end-to-end research automation increasingly plausible, but they target relatively stable scientific domains. We argue that AI-native cybersecurity is a different kind of scientific object. Its recurring units of study are security events and interaction traces, not static assets; its model and tool substrate is non-stationary, not steady-state; and credible evaluation depends on digital twins, cyber ranges, and auditable evidence rather than on a single benchmark score. We call this objec",
+    "released": "2026-06-29"
+  },
+  {
+    "name": "NanoResearch: Co-Evolving Skills, Memory, and Policy for Personalized Research Automation",
+    "url": "http://arxiv.org/abs/2605.10813v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "LLM-powered multi-agent systems can now automate the full research pipeline from ideation to paper writing, but a fundamental question remains: automation for whom? Researchers operate under different resource configurations, hold different methodological preferences, and target different output formats. A system that produces uniform outputs regardless of these differences will systematically under-serve every individual user, making personalization a precondition for research automation to be genuinely usable. However, achieving it requires three capabilities that current systems lack: accum",
+    "released": "2026-05-11"
+  },
+  {
+    "name": "AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery",
+    "url": "http://arxiv.org/abs/2604.05550v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Artificial intelligence research increasingly depends on prolonged cycles of reproduction, debugging, and iterative refinement to achieve State-Of-The-Art (SOTA) performance, creating a growing need for systems that can accelerate the full pipeline of empirical model optimization. In this work, we introduce AutoSOTA, an end-to-end automated research system that advances the latest SOTA models published in top-tier AI papers to reproducible and empirically improved new SOTA models. We formulate this problem through three tightly coupled stages: resource preparation and goal setting; experiment ",
+    "released": "2026-04-07"
+  },
+  {
+    "name": "HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery",
+    "url": "http://arxiv.org/abs/2603.07444v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Large language models (LLMs) have enabled agent-based systems that aim to automate scientific research workflows. Most existing approaches focus on fully autonomous discovery, where AI systems generate research ideas, conduct analyses, and produce manuscripts with minimal human involvement. However, empirical research in economics and the social sciences poses additional constraints: research questions must be grounded in available datasets, identification strategies require careful design, and human judgment remains essential for evaluating economic significance. We introduce HLER (Human-in-t",
+    "released": "2026-03-08"
+  },
+  {
+    "name": "DOVA: Deliberation-First Multi-Agent Orchestration for Autonomous Research Automation",
+    "url": "http://arxiv.org/abs/2603.13327v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Large language model (LLM) agents have demonstrated remarkable capabilities in tool use, reasoning, and code generation, yet single-agent systems exhibit fundamental limitations when confronted with complex research tasks demanding multi-source synthesis, adversarial verification, and personalized delivery. We present DOVA (Deep Orchestrated Versatile Agent), a multi-agent platform introducing three key innovations: (1) deliberation-first orchestration, where explicit meta-reasoning precedes tool invocation, informed by a persistent user model and entity-aware conversation context; (2) hybrid ",
+    "released": "2026-03-04"
+  },
+  {
+    "name": "Distinguishing Autonomous AI Agents from Collaborative Agentic Systems: A Comprehensive Framework for Understanding Modern Intelligent Architectures",
+    "url": "http://arxiv.org/abs/2506.01438v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "The emergence of large language models has catalyzed two distinct yet interconnected paradigms in artificial intelligence: standalone AI Agents and collaborative Agentic AI ecosystems. This comprehensive study establishes a definitive framework for distinguishing these architectures through systematic analysis of their operational principles, structural compositions, and deployment methodologies. We characterize AI Agents as specialized, tool-enhanced systems leveraging foundation models for targeted automation within constrained environments. Conversely, Agentic AI represents sophisticated mu",
+    "released": "2025-06-02"
+  },
+  {
+    "name": "AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges",
+    "url": "http://arxiv.org/abs/2505.10468v5",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "This review critically distinguishes between AI Agents and Agentic AI, offering a structured, conceptual taxonomy, application mapping, and analysis of opportunities and challenges to clarify their divergent design philosophies and capabilities. We begin by outlining the search strategy and foundational definitions, characterizing AI Agents as modular systems driven and enabled by LLMs and LIMs for task-specific automation. Generative AI is positioned as a precursor providing the foundation, with AI agents advancing through tool integration, prompt engineering, and reasoning enhancements. We t",
+    "released": "2025-05-15"
+  },
+  {
+    "name": "ARA-Labs/Agent-Native-Research-Artifact",
+    "url": "https://www.agenticresearch.sh/",
+    "repo_url": "https://github.com/ARA-Labs/Agent-Native-Research-Artifact",
+    "source": "github",
+    "summary": "Research Artifact Protocol for Rigorous and Trustworthy AI Scientists",
+    "released": "2026-03-27",
+    "stars": 713
+  },
+  {
+    "name": "bio-xyz/BioAgents",
+    "url": "https://github.com/bio-xyz/BioAgents",
+    "repo_url": "https://github.com/bio-xyz/BioAgents",
+    "source": "github",
+    "summary": "BioAgents: An AI scientist framework for autonomous deep research in biological sciences. Multi-agent system combining literature analysis agents with data scientist agents to enable deep research automation through user feedback integration and iterative scientific discovery. Inspired by advances in Edison Kosmos, Sakana AI, K-Dense and others.",
+    "released": "2025-10-17",
+    "stars": 185
+  },
+  {
+    "name": "KalarisLabs/research-agent-skills",
+    "url": "https://docs.kalarislabs.com/research-agent-skills",
+    "repo_url": "https://github.com/KalarisLabs/research-agent-skills",
+    "source": "github",
+    "summary": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer review. Claude Code, Codex, Cursor, Gemini CLI and any Agent Skills harness. npx skills add KalarisLabs/research-agent-skills",
+    "released": "2026-07-07",
+    "stars": 184
+  },
+  {
+    "name": "Omni-Scientist/OmniScientist",
+    "url": "https://omni-scientist.github.io/",
+    "repo_url": "https://github.com/Omni-Scientist/OmniScientist",
+    "source": "github",
+    "summary": "An Omni-Modal, Omni-Discipline AI Scientist",
+    "released": "2026-08-16",
+    "stars": 175
+  },
+  {
+    "name": "Eldergenix/Plato-Scientific-Research-Autonomous-Agent",
+    "url": "https://plato-production-dd69.up.railway.app/",
+    "repo_url": "https://github.com/Eldergenix/Plato-Scientific-Research-Autonomous-Agent",
+    "source": "github",
+    "summary": "Multi-agent AI scientist that turns experimental data into > publication-ready research papers.",
+    "released": "2026-04-29",
+    "stars": 106
+  },
+  {
+    "name": "jataware/open-coscientist",
+    "url": "https://github.com/jataware/open-coscientist",
+    "repo_url": "https://github.com/jataware/open-coscientist",
+    "source": "github",
+    "summary": "Open Coscientist is an open-source adaptation based on Google Research's AI Co-Scientist research paper. We provide an open implementation that generates, reviews, ranks, and evolves research hypotheses using the multi-agent architecture described.",
+    "released": "2026-01-15",
+    "stars": 70
+  },
+  {
+    "name": "conradry/open-coscientist-agents",
+    "url": "https://github.com/conradry/open-coscientist-agents",
+    "repo_url": "https://github.com/conradry/open-coscientist-agents",
+    "source": "github",
+    "summary": "Implementation of Google Deepmind's AI co-scientist with LangGraph and GPT Researcher",
+    "released": "2025-04-04",
+    "stars": 68
+  },
+  {
+    "name": "mlbio-epfl/HeurekaBench",
+    "url": "https://brbiclab.epfl.ch/projects/heurekabench/",
+    "repo_url": "https://github.com/mlbio-epfl/HeurekaBench",
+    "source": "github",
+    "summary": "[ICLR 2026] A framework to \"create benchmarks\" and \"evaluate AI co-scientists\" in experimental data-driven real-world scientific research.",
+    "released": "2025-12-22",
+    "stars": 22
+  },
+  {
+    "name": "HolobiomicsLab/Perspicacite-AI",
+    "url": "https://holobiomicslab.cnrs.fr/perspicacite/",
+    "repo_url": "https://github.com/HolobiomicsLab/Perspicacite-AI",
+    "source": "github",
+    "summary": "An agentic AI assistant designed for scientists, researchers, and students who want to find and understand academic literature without getting lost in hundreds of papers",
+    "released": "2026-03-18",
+    "stars": 21
+  },
+  {
+    "name": "ai-in-pm/AI-Co-Scientist",
+    "url": "https://github.com/ai-in-pm/AI-Co-Scientist",
+    "repo_url": "https://github.com/ai-in-pm/AI-Co-Scientist",
+    "source": "github",
+    "summary": "AI Co-Scientist is a comprehensive multi-agent AI system designed for scientific research and hypothesis generation. ",
+    "released": "2025-03-04",
+    "stars": 20
+  },
+  {
+    "name": "khoj-ai/khoj",
+    "url": "https://khoj.dev",
+    "repo_url": "https://github.com/khoj-ai/khoj",
+    "source": "github",
+    "summary": "Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.",
+    "released": "2021-08-16",
+    "stars": 38212
+  },
+  {
+    "name": "assafelovic/gpt-researcher",
+    "url": "https://gptr.dev",
+    "repo_url": "https://github.com/assafelovic/gpt-researcher",
+    "source": "github",
+    "summary": "An autonomous agent that conducts deep research on any data using any LLM providers",
+    "released": "2023-05-12",
+    "stars": 30869
+  }
+]
