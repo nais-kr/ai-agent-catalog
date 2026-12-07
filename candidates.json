@@ -1,0 +1,244 @@
+[
+  {
+    "name": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+    "url": "http://arxiv.org/abs/2611.39561v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "In agentic science, coding agents act as AI scientists: they write research papers from their repositories and revise them under a large language model (LLM) reviewer, yet nothing in this loop checks that the numbers they type follow from the data. We introduce PaperAnchor, a check that runs at each edit. For every number it writes, the agent also writes a short recipe, a few lines of Python that return the unrounded value from the raw data, and a Claude Code hook reruns it as soon as the number is typed. To find where such a check belongs, we build AnchorBench, a testbed of recent arXiv paper",
+    "released": "2026-11-29"
+  },
+  {
+    "name": "ScientistCrew: A Multi-Agent Crew of AI Scientists That Writes, Checks, and Polishes Your Paper",
+    "url": "http://arxiv.org/abs/2611.39546v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Agentic science, in which language-model agents act as AI scientists, can now turn a research repository into a complete paper, but a draft that reads well is not a draft that is right: numbers drift from the data, citations describe a different paper, claims outgrow the experiments, and figures clip their own labels. We present ScientistCrew, an open-source multi-agent system of 30 specialist agents for automated scientific writing, organized the way a lab is. Every hand-off is checked in code before the next agent builds on it: numbers recompute from the raw results, citations are read again",
+    "released": "2026-11-29"
+  },
+  {
+    "name": "SciGenesis: Building Executable Scientific Worlds for Embodied Intelligence",
+    "url": "http://arxiv.org/abs/2611.36784v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "AI scientists can already search the literature, propose hypotheses and design experiments, yet wet-lab execution still largely depends on human researchers. Embodied agents could take over these complex, repetitive operations, but training them directly on real instruments is risky, making simulation a practical alternative. Existing simulation assets, however, primarily target household settings and lack realistic instrument behavior. To address this critical gap, we present SciGenesis, a library of 500 high-quality scientific instrument assets across five disciplines: general laboratory wor",
+    "released": "2026-11-27"
+  },
+  {
+    "name": "DeepQuest: From Knowledge Gaps to Scientific Discovery in Alzheimer's Disease",
+    "url": "http://arxiv.org/abs/2611.26343v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Automating experiments does not necessarily advance scientific understanding. Research agents must identify meaningful knowledge gaps, determine what available data can resolve, and assess whether their findings advance existing knowledge. We introduce DeepQuest, a knowledge-gap-driven AI scientist framework for Alzheimer's disease research. DeepQuest transforms unresolved questions from domain reviews into traceable, testable hypotheses and prioritizes them through data feasibility screening and groupwise Elo ranking. It couples iterative experimentation with two-level auditing that separates",
+    "released": "2026-11-19"
+  },
+  {
+    "name": "TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs",
+    "url": "http://arxiv.org/abs/2611.26248v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "AI agents are increasingly expected to act as AI scientists, which requires three increasingly open abilities: carrying out a given computational workflow correctly, choosing the next measurements from a given design space, and designing their own experiments. Existing benchmarks mainly evaluate the first two abilities, in a terminal or in a closed loop that selects from predefined candidates. Evaluating the third ability requires reliably executing an experiment that an agent designs, with readings grounded in a real laboratory. We introduce TwinLab-Bench, which evaluates AI scientists on sel",
+    "released": "2026-11-19"
+  },
+  {
+    "name": "DiscoveryAgent: A Framework for Scientist-centric Agentic AI",
+    "url": "http://arxiv.org/abs/2611.21950v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "AI agents can assist scientific research, but balancing autonomous investigation with scientists' ability to inspect and redirect ongoing work remains a central design challenge. We present DiscoveryAgent, a domain-agnostic, scientist-centric system that combines autonomous investigation with scientist-directed hypothesis steering. Scientists select, refine, or replace hypotheses between research rounds, while audit agents interrogate checkpointed records to trace claims, reproduce analyses, and inform subsequent decisions. Across two predictive modeling tasks, DiscoveryAgent produced the best",
+    "released": "2026-11-16"
+  },
+  {
+    "name": "Asking the right question is key to AI discovery in a chain of hypotheses",
+    "url": "http://arxiv.org/abs/2611.19841v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Artificial intelligence (AI) scientists pursue discovery through a chain of hypotheses, fitting candidate models to existing observations and often choosing experiments where those models disagree most. Yet when early data miss a narrow feature, model selection favors simple curves that agree across the unmea- sured gap, so disagreement-guided search has no reason to look where the new phenomenon lies. When we tested two frontier AI scientists, Claude Sonnet 5.5 and GPT-6.1-Sol, across 32 closed-loop trials with a narrow peak omitted from the starting data, both sampled inside the peak region ",
+    "released": "2026-11-15"
+  },
+  {
+    "name": "Eliciting Research Taste in LLMs through Future Research Direction Choice",
+    "url": "http://arxiv.org/abs/2611.19794v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Research taste is increasingly discussed in the context of AI scientists, yet remains little studied or measured in LLMs. This judgment matters especially in open-ended research, where a direction must be chosen before a verifiable objective is available. We operationalize research taste through one task of the scientific workflow: choosing which future research direction to pursue given a research goal and current results. Rather than predicting downstream scientometric metrics or treating author choices as objectively correct, we evaluate models against human-authored future-work directions ",
+    "released": "2026-11-15"
+  },
+  {
+    "name": "Sage-Taiyi: A Metacognitive Architecture for Scientific Discovery",
+    "url": "http://arxiv.org/abs/2611.12762v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "We introduce Sage-Taiyi, a metacognition-inspired architecture that uses accumulated scientific understanding to guide what to investigate next and how to investigate it. Through explicit monitoring and control, the system revises its understanding of evidence, assumptions, and unresolved questions, then uses these assessments to adapt research targets and select reusable reasoning methods. On Taiyi-Bench, an AI co-scientist ideation benchmark comprising 265 tasks from 50 papers across ten disciplines, Sage-Taiyi ranks first on all eight metrics of historical rediscovery and open-ended ideatio",
+    "released": "2026-11-09"
+  },
+  {
+    "name": "Scientist World: Grow a Research World for AI-Scientists",
+    "url": "http://arxiv.org/abs/2611.08478v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "AI-Scientists arrived, but a world for them to grow in did not. Human scientists take theirs for granted $-$ centuries of open problems and shared ideas, waiting in the scientific literature. To AI-Scientists, that world is readable but not runnable, so we build Scientist World for them: every research paper becomes an executable environment. Our autonomous pipeline extracts each paper's open-ended research question and reproduces its proposed method as the baseline; an AI-Scientist entering the environment is evaluated against what the human authors achieved. We release the first 1,000 verifi",
+    "released": "2026-11-05"
+  },
+  {
+    "name": "RingMoClaw: An Experience-Inspired Multi-Agent Framework for Self-Evolving Research in Remote Sensing",
+    "url": "http://arxiv.org/abs/2609.00814v3",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Remote sensing visual models have continuously advanced various interpretation tasks. However, the research process behind model improvement still heavily relies on manual expertise, requiring extensive trial-and-error iterations in model design, data processing, and performance diagnosis. Existing agent-based approaches mainly focus on task execution and workflow orchestration, while lacking the capability of autonomous research iteration for continuous performance optimization. To address this issue, we propose RingMoClaw, an experience-inspired self-evolving multi-agent framework for remote",
+    "released": "2026-09-01"
+  },
+  {
+    "name": "Hephaestus: Toward a Cybersecurity AI Scientist",
+    "url": "http://arxiv.org/abs/2606.29981v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Cyber offense is moving to machine speed; cyber research itself is not. Existing AI scientist systems make end-to-end research automation increasingly plausible, but they target relatively stable scientific domains. We argue that AI-native cybersecurity is a different kind of scientific object. Its recurring units of study are security events and interaction traces, not static assets; its model and tool substrate is non-stationary, not steady-state; and credible evaluation depends on digital twins, cyber ranges, and auditable evidence rather than on a single benchmark score. We call this objec",
+    "released": "2026-06-29"
+  },
+  {
+    "name": "NanoResearch: Co-Evolving Skills, Memory, and Policy for Personalized Research Automation",
+    "url": "http://arxiv.org/abs/2605.10813v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "LLM-powered multi-agent systems can now automate the full research pipeline from ideation to paper writing, but a fundamental question remains: automation for whom? Researchers operate under different resource configurations, hold different methodological preferences, and target different output formats. A system that produces uniform outputs regardless of these differences will systematically under-serve every individual user, making personalization a precondition for research automation to be genuinely usable. However, achieving it requires three capabilities that current systems lack: accum",
+    "released": "2026-05-11"
+  },
+  {
+    "name": "AutoSOTA: An End-to-End Automated Research System for State-of-the-Art AI Model Discovery",
+    "url": "http://arxiv.org/abs/2604.05550v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Artificial intelligence research increasingly depends on prolonged cycles of reproduction, debugging, and iterative refinement to achieve State-Of-The-Art (SOTA) performance, creating a growing need for systems that can accelerate the full pipeline of empirical model optimization. In this work, we introduce AutoSOTA, an end-to-end automated research system that advances the latest SOTA models published in top-tier AI papers to reproducible and empirically improved new SOTA models. We formulate this problem through three tightly coupled stages: resource preparation and goal setting; experiment ",
+    "released": "2026-04-07"
+  },
+  {
+    "name": "HLER: Human-in-the-Loop Economic Research via Multi-Agent Pipelines for Empirical Discovery",
+    "url": "http://arxiv.org/abs/2603.07444v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Large language models (LLMs) have enabled agent-based systems that aim to automate scientific research workflows. Most existing approaches focus on fully autonomous discovery, where AI systems generate research ideas, conduct analyses, and produce manuscripts with minimal human involvement. However, empirical research in economics and the social sciences poses additional constraints: research questions must be grounded in available datasets, identification strategies require careful design, and human judgment remains essential for evaluating economic significance. We introduce HLER (Human-in-t",
+    "released": "2026-03-08"
+  },
+  {
+    "name": "DOVA: Deliberation-First Multi-Agent Orchestration for Autonomous Research Automation",
+    "url": "http://arxiv.org/abs/2603.13327v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Large language model (LLM) agents have demonstrated remarkable capabilities in tool use, reasoning, and code generation, yet single-agent systems exhibit fundamental limitations when confronted with complex research tasks demanding multi-source synthesis, adversarial verification, and personalized delivery. We present DOVA (Deep Orchestrated Versatile Agent), a multi-agent platform introducing three key innovations: (1) deliberation-first orchestration, where explicit meta-reasoning precedes tool invocation, informed by a persistent user model and entity-aware conversation context; (2) hybrid ",
+    "released": "2026-03-04"
+  },
+  {
+    "name": "Distinguishing Autonomous AI Agents from Collaborative Agentic Systems: A Comprehensive Framework for Understanding Modern Intelligent Architectures",
+    "url": "http://arxiv.org/abs/2506.01438v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "The emergence of large language models has catalyzed two distinct yet interconnected paradigms in artificial intelligence: standalone AI Agents and collaborative Agentic AI ecosystems. This comprehensive study establishes a definitive framework for distinguishing these architectures through systematic analysis of their operational principles, structural compositions, and deployment methodologies. We characterize AI Agents as specialized, tool-enhanced systems leveraging foundation models for targeted automation within constrained environments. Conversely, Agentic AI represents sophisticated mu",
+    "released": "2025-06-02"
+  },
+  {
+    "name": "AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges",
+    "url": "http://arxiv.org/abs/2505.10468v5",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "This review critically distinguishes between AI Agents and Agentic AI, offering a structured, conceptual taxonomy, application mapping, and analysis of opportunities and challenges to clarify their divergent design philosophies and capabilities. We begin by outlining the search strategy and foundational definitions, characterizing AI Agents as modular systems driven and enabled by LLMs and LIMs for task-specific automation. Generative AI is positioned as a precursor providing the foundation, with AI agents advancing through tool integration, prompt engineering, and reasoning enhancements. We t",
+    "released": "2025-05-15"
+  },
+  {
+    "name": "PARIS: A multi-agent LLM framework for end-to-end, PRISMA-guided systematic literature reviews with pre-synthesis corpus quality assessment",
+    "url": "http://arxiv.org/abs/2611.12222v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Systematic literature reviews (SRs) remain slow and labor-intensive, and most automation tools address single stages of the workflow. We present PARIS (PRISMA Agentic Research Intelligence System), an open-source framework in which a conductor agent running in Claude Code orchestrates 15 specialized large language model (LLM) agents, from scoping a research question to exporting a manuscript draft. Agents are specified declaratively, coordinate exclusively through persisted artifacts that the conductor validates before every transition, and delegate retrieval, bibliometric analysis and scoring",
+    "released": "2026-11-09"
+  },
+  {
+    "name": "Advances in Agentic Computer Graphics",
+    "url": "http://arxiv.org/abs/2611.01860v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Computer graphics is built on code. Large language model (LLM) agents can now generate graphics code and iteratively refine it through various feedback. This capability opens the door to a potentially new paradigm of computer graphics, with graphics algorithms increasingly built around agentic systems to automate progressively complex tasks. Over the past years, research on agentic graphics has expanded rapidly across a diverse range of tasks. This rapid growth makes it increasingly difficult for manual literature reviews to keep pace with new developments. At the same time, similar ideas are ",
+    "released": "2026-11-01"
+  },
+  {
+    "name": "Usable Is Not Enough: Trust in Unchecked AI Synthesis in CoSLR, a Human-AI System for Systematic Literature Reviews",
+    "url": "http://arxiv.org/abs/2609.22248v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Systematic literature reviews (SLRs) are central to evidence-based research but remain labour-intensive across planning, screening, analysis, and reporting. Large language models (LLMs) can now produce fluent, citation-bearing review text, making it hard to tell verified synthesis from synthesis that only appears authoritative. Human-AI systems therefore rely on researchers checking generated output before accepting it. We present CoSLR, a multi-agent system that supports the SLR workflow through a three-phase pipeline combining LLM agents with retrieval-augmented generation (RAG), and places ",
+    "released": "2026-09-05"
+  },
+  {
+    "name": "Systematic Literature Reviews With Two Multi-Agentic Systems And Human-In-The-Loop",
+    "url": "http://arxiv.org/abs/2607.21920v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Systematic literature review of clinical trials drives regulatory decision-making, but conventional screening and extraction are time-consuming, labor-intensive, and vulnerable to study selection bias. We propose two fit-to-purpose multi-agentic systems (MAS) for systematic literature review, with human-in-the-loop. The screening MAS uses multiple LLM agents with heterogeneous personas and multiround cross-review, and uniformly improves accuracy over a single-LLM baseline. The extraction MAS combines standardization, an iterative correction loop, and retrieval-based context control to ensure a",
+    "released": "2026-07-24"
+  },
+  {
+    "name": "From Anatomy to Smells: An Empirical Study of SKILL.md in Agent Skills",
+    "url": "http://arxiv.org/abs/2607.01456v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Agent Skills provide on-demand domain knowledge to LLM agents without requiring model retraining. Each Agent Skill is defined by a mandatory SKILL$.$md file containing metadata and an unstructured Markdown body whose contents are left entirely to the skill author. Despite the rapid adoption of Agent Skills, little is known about how these files are authored or whether existing authoring guidelines are followed in practice. In this paper, we present the first systematic study of SKILL$.$md files as a software artifact. We qualitatively analyze 238 real-world skills and derive a taxonomy of 13 h",
+    "released": "2026-07-01"
+  },
+  {
+    "name": "Harnessing Agent Skills: Architectural Patterns and a Reference Architecture for Skill-Mediated LLM Agents",
+    "url": "http://arxiv.org/abs/2606.20631v2",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "CONTEXT: Agent skills package reusable behavioural guidance and resources that large language model agents load or apply during a run. Within the agent harness, agent skill harnessing comprises connected architectural responsibilities that govern which skills enter a run, which actions they can cause, and how their use is recorded and informs revision. OBJECTIVES: We identify architectural patterns for agent skill harnessing and organise their responsibilities into a reference architecture that makes these connections explicit. METHODS: A multivocal literature review covered 36 practitioner sy",
+    "released": "2026-05-29"
+  },
+  {
+    "name": "IntrAgent: An LLM Agent for Content-Grounded Information Retrieval through Literature Review",
+    "url": "http://arxiv.org/abs/2604.22861v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Scientific research relies on accurate information retrieval from literature to support analytical decisions. In this work, we introduce a new task, INformation reTRieval through literAture reVIEW (IntraView), which aims to automate fine-grained information retrieval faithfully grounded in the provided content in response to research-driven queries, and propose IntrAgent, an LLM-based agent that addresses this challenging task. In particular, IntrAgent is designed to mimic human behaviors when reading literature for information retrieval -- identifying relevant sections and then iteratively ex",
+    "released": "2026-04-23"
+  },
+  {
+    "name": "The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis",
+    "url": "http://arxiv.org/abs/2602.10453v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "The evolution of Large Language Models (LLMs) has resulted in a paradigm shift towards autonomous agents, necessitating robust security against Prompt Injection (PI) vulnerabilities where untrusted inputs hijack agent behaviors. This SoK presents a comprehensive overview of the PI landscape, covering attacks, defenses, and their evaluation practices. Through a systematic literature review and quantitative analysis, we establish taxonomies that categorize PI attacks by payload generation strategies (heuristic vs. optimization) and defenses by intervention stages (text, model, and execution leve",
+    "released": "2026-02-11"
+  },
+  {
+    "name": "SocialVeil: Probing Social Intelligence of Language Agents under Communication Barriers",
+    "url": "http://arxiv.org/abs/2602.05115v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "Large language models (LLMs) are increasingly evaluated in interactive environments to test their social intelligence. However, existing benchmarks often assume idealized communication between agents, limiting our ability to diagnose whether LLMs can maintain and repair interactions in more realistic, imperfect settings. To close this gap, we present \\textsc{SocialVeil}, a social learning environment that can simulate social interaction under cognitive-difference-induced communication barriers. Grounded in a systematic literature review of communication challenges in human interaction, \\textsc",
+    "released": "2026-02-04"
+  },
+  {
+    "name": "InfiAgent: An Infinite-Horizon Framework for General-Purpose Autonomous Agents",
+    "url": "http://arxiv.org/abs/2601.03204v1",
+    "repo_url": "",
+    "source": "arxiv",
+    "summary": "LLM agents can reason and use tools, but they often break down on long-horizon tasks due to unbounded context growth and accumulated errors. Common remedies such as context compression or retrieval-augmented prompting introduce trade-offs between information fidelity and reasoning stability. We present InfiAgent, a general-purpose framework that keeps the agent's reasoning context strictly bounded regardless of task duration by externalizing persistent state into a file-centric state abstraction. At each step, the agent reconstructs context from a workspace state snapshot plus a fixed window o",
+    "released": "2026-01-06"
+  },
+  {
+    "name": "ARA-Labs/Agent-Native-Research-Artifact",
+    "url": "https://www.agenticresearch.sh/",
+    "repo_url": "https://github.com/ARA-Labs/Agent-Native-Research-Artifact",
+    "source": "github",
+    "summary": "Research Artifact Protocol for Rigorous and Trustworthy AI Scientists",
+    "released": "2026-03-27",
+    "stars": 716
+  },
+  {
+    "name": "KalarisLabs/research-agent-skills",
+    "url": "https://docs.kalarislabs.com/research-agent-skills",
+    "repo_url": "https://github.com/KalarisLabs/research-agent-skills",
+    "source": "github",
+    "summary": "Turn any AI agent into a research co-scientist: 280+ open-source agent skills for literature reviews, hypotheses, experimental design, data analysis, paper writing, citation verification and peer review. Claude Code, Codex, Cursor, Gemini CLI and any Agent Skills harness. npx skills add KalarisLabs/research-agent-skills",
+    "released": "2026-07-07",
+    "stars": 246
+  }
+]
